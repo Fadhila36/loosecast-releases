@@ -12,6 +12,21 @@
 
 ---
 
+## Apa itu LooseCast?
+
+**LooseCast** adalah aplikasi desktop (*self-hosted* di jaringan lokal/LAN) untuk kreator konten dan *streamer* yang menggabungkan **Stream Deck nirkabel berbasis PWA** dan **overlay OBS interaktif** tanpa bergantung pada layanan cloud untuk kontrol siaran harian.
+
+## Fungsi & Fitur Utama
+
+- **Mobile Deck (PWA)**: Ubah smartphone atau tablet di jaringan Wi-Fi yang sama menjadi Stream Deck nirkabel melalui pairing QR/kode dengan sinkronisasi WebSocket realtime.
+- **Overlay Studio & OBS Control**: Terhubung ke OBS WebSocket v5 untuk mengatur *scene*, *streaming*, *recording*, *replay buffer*, serta menampilkan Browser Source overlay dengan live preview dan editor visual.
+- **Guest Canvas**: Isolasi kamera jendela pop-out Discord secara lokal untuk kolaborasi siaran, mendukung preset 16:9 dan 9:16, indikator pembicara, avatar/GIF lokal, serta pengosongan tampilan otomatis saat sumber tidak aktif.
+- **Mic Monitor**: Kontrol *mute* mikrofon sistem atau input OBS secara dua arah melalui *global shortcut* desktop dan Mobile Deck, lengkap dengan timer *mute* dan *hold-to-cough*.
+- **Clipper & Media Tools**: Potong, ekspor, dan kelola media lokal dengan FFmpeg/FFprobe yang sudah terbundel di dalam aplikasi.
+- **Counters & Macros**: Counter skor/statistik realtime dan automasi macro multi-langkah untuk mempercepat alur siaran.
+- **Backup, Lisensi & Diagnostics**: Ekspor/impor arsip `.lcbackup`, dukungan lisensi Free/Pro dengan verifikasi offline Ed25519, serta pelaporan error *opt-in*.
+- **Auto-Update Aman**: Pembaruan otomatis di dalam aplikasi yang diverifikasi secara kriptografi sebelum dipasang.
+
 ## Unduh Installer
 
 Kunjungi halaman **[Latest Release](https://github.com/Fadhila36/loosecast-releases/releases/latest)** untuk mengunduh:
@@ -22,6 +37,6 @@ Kunjungi halaman **[Latest Release](https://github.com/Fadhila36/loosecast-relea
 
 ## Keamanan & Verifikasi
 
-- **Verifikasi Checksum**: Setiap rilis menyertakan `SHA256SUMS.txt` untuk memverifikasi integritas file sebelum instalasi manual.
-- **Auto-Update Bertanda Tangan**: Pembaruan dalam aplikasi diverifikasi secara kriptografi menggunakan tanda tangan Ed25519/minisign (`.sig`) melalui `latest.json`.
-- **Source Code**: Kode sumber utama LooseCast dikelola pada repositori privat.
+- **Verifikasi Checksum**: Setiap rilis menyertakan `SHA256SUMS.txt` untuk memastikan keutuhan file installer.
+- **Tanda Tangan Kriptografi**: Manifest `latest.json` dan file `.sig` diverifikasi menggunakan kunci publik Ed25519/minisign bawaan aplikasi.
+- **Privasi & Source Code**: Kontrol siaran, audio, dan media berjalan secara lokal di perangkat Anda. Kode sumber utama dikelola pada repositori privat.
