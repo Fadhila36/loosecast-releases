@@ -1,0 +1,7 @@
+.env
+.env.*
+*.pem
+*.key
+*.dump
+node_modules/
+.next/

@@ -27,6 +27,10 @@
 - **Backup, Lisensi & Diagnostics**: Ekspor/impor arsip `.lcbackup`, dukungan lisensi Free/Pro dengan verifikasi offline Ed25519, serta pelaporan error *opt-in*.
 - **Auto-Update Aman**: Pembaruan otomatis di dalam aplikasi yang diverifikasi secara kriptografi sebelum dipasang.
 
+## Situs LooseCast
+
+Lihat [panduan penggunaan](https://loosecast.web.id/help) atau [pilih installer](https://loosecast.web.id/download) untuk Windows dan Linux.
+
 ## Unduh Installer
 
 Kunjungi halaman **[Latest Release](https://github.com/Fadhila36/loosecast-releases/releases/latest)** untuk mengunduh:
