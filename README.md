@@ -1,46 +1,75 @@
-<h1 align="center">LooseCast Releases</h1>
+<h1 align="center">LooseCast</h1>
+
+<p align="center"><strong>Kendalikan OBS Studio dari ponselmu.</strong><br>
+Ganti scene, bisukan mikrofon, putar meme, dan ubah skor tanpa keluar dari game.</p>
 
 <p align="center">
-  Repositori distribusi publik resmi untuk installer desktop <strong>LooseCast</strong> dan manifest pembaruan otomatis bertanda tangan (<code>latest.json</code>).
+  <a href="https://loosecast.web.id/"><strong>Situs</strong></a> ·
+  <a href="https://loosecast.web.id/download"><strong>Unduh</strong></a> ·
+  <a href="https://docs.loosecast.web.id/"><strong>Panduan</strong></a> ·
+  <a href="https://loosecast.web.id/changelog"><strong>Catatan rilis</strong></a> ·
+  <a href="README.en.md"><strong>English</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Fadhila36/loosecast-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Fadhila36/loosecast-releases?label=Latest%20Release" alt="Latest Release"></a>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64%20%7C%20Linux%20x64-4B5563" alt="Platform">
-  <img src="https://img.shields.io/badge/Auto--Update-Tauri%20v2%20Signed-24C8DB" alt="Tauri v2 Signed">
+  <a href="https://github.com/Fadhila36/loosecast-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Fadhila36/loosecast-releases?label=Versi%20terbaru&color=2f74c4" alt="Versi terbaru"></a>
+  <img src="https://img.shields.io/badge/Windows%2010%20%7C%2011-x64-4B5563" alt="Windows 10 dan 11 x64">
+  <img src="https://img.shields.io/badge/Linux-x64-4B5563" alt="Linux x64">
 </p>
+
+![Halaman Beranda LooseCast](images/home-id.webp)
+
+LooseCast dipasang di komputer. Ponselmu cukup membuka browser dan memindai kode QR, tanpa memasang aplikasi. Perintah dari ponsel dikirim langsung ke komputer lewat Wi-Fi di rumahmu.
+
+## Unduh
+
+Buka [halaman Unduh](https://loosecast.web.id/download) atau [rilis terbaru di GitHub](https://github.com/Fadhila36/loosecast-releases/releases/latest), lalu pilih berkas untuk komputermu.
+
+| Komputermu | Pilih berkas yang berakhiran |
+| --- | --- |
+| Windows 10 atau 11 | `x64-setup.exe` |
+| Ubuntu, Debian, atau Linux Mint | `amd64.deb` |
+| Linux lainnya | `amd64.AppImage` |
+
+Kamu juga memerlukan [OBS Studio](https://obsproject.com/) versi 28 atau lebih baru.
+
+## Mulai dalam empat langkah
+
+1. [Pasang LooseCast](https://docs.loosecast.web.id/instalasi)
+2. [Hubungkan OBS](https://docs.loosecast.web.id/obs)
+3. [Pasangkan ponsel](https://docs.loosecast.web.id/ponsel)
+4. [Coba siaran latihan](https://docs.loosecast.web.id/latihan)
+
+## Yang bisa kamu lakukan
+
+<img src="images/phone-deck.webp" alt="Tombol Deck di ponsel" width="220" align="right">
+
+- **Mobile Deck:** susun tombol sendiri di ponsel atau tablet.
+- **Kontrol OBS:** ganti scene, atur suara, rekam, dan mulai siaran.
+- **Mic Monitor:** bisukan mikrofon dengan satu tombol, lengkap dengan tanda di layar.
+- **Meme dan efek suara:** tampilkan gambar, video, dan suara di atas siaran.
+- **Skor dan penghitung:** ubah angka dari ponsel dan tampilkan di siaran.
+- **Kanvas Tamu:** tampilkan kamera teman dari Discord sebagai kotak terpisah (khusus Windows).
+- **Auto-Clipper:** potong rekaman menjadi klip untuk TikTok, Reels, Shorts, atau YouTube.
+- **Macro:** jalankan beberapa aksi dengan satu ketukan.
+
+Semua fitur gratis selama uji publik.
+
+<br clear="right">
+
+## Privasi dan keamanan
+
+- Kontrol, media, dan pembuatan klip diproses di komputermu.
+- Hanya ponsel yang kamu pasangkan yang bisa terhubung, dan kamu mengatur izinnya.
+- Pembaruan otomatis hanya dipasang jika tanda tangan digitalnya cocok.
+- Setiap rilis menyertakan `SHA256SUMS.txt` untuk [memeriksa keaslian berkas](https://docs.loosecast.web.id/instalasi).
+
+Selengkapnya ada di [kebijakan privasi](https://loosecast.web.id/privacy).
+
+## Butuh bantuan?
+
+Coba [Pemecahan masalah](https://docs.loosecast.web.id/masalah) dulu. Kalau belum selesai, [kirim laporan](https://loosecast.web.id/help).
 
 ---
 
-## Apa itu LooseCast?
-
-**LooseCast** adalah aplikasi desktop (*self-hosted* di jaringan lokal/LAN) untuk kreator konten dan *streamer* yang menggabungkan **Stream Deck nirkabel berbasis PWA** dan **overlay OBS interaktif** tanpa bergantung pada layanan cloud untuk kontrol siaran harian.
-
-## Fungsi & Fitur Utama
-
-- **Mobile Deck (PWA)**: Ubah smartphone atau tablet di jaringan Wi-Fi yang sama menjadi Stream Deck nirkabel melalui pairing QR/kode dengan sinkronisasi WebSocket realtime.
-- **Overlay Studio & OBS Control**: Terhubung ke OBS WebSocket v5 untuk mengatur *scene*, *streaming*, *recording*, *replay buffer*, serta menampilkan Browser Source overlay dengan live preview dan editor visual.
-- **Guest Canvas**: Isolasi kamera jendela pop-out Discord secara lokal untuk kolaborasi siaran, mendukung preset 16:9 dan 9:16, indikator pembicara, avatar/GIF lokal, serta pengosongan tampilan otomatis saat sumber tidak aktif.
-- **Mic Monitor**: Kontrol *mute* mikrofon sistem atau input OBS secara dua arah melalui *global shortcut* desktop dan Mobile Deck, lengkap dengan timer *mute* dan *hold-to-cough*.
-- **Clipper & Media Tools**: Potong, ekspor, dan kelola media lokal dengan FFmpeg/FFprobe yang sudah terbundel di dalam aplikasi.
-- **Counters & Macros**: Counter skor/statistik realtime dan automasi macro multi-langkah untuk mempercepat alur siaran.
-- **Backup, Lisensi & Diagnostics**: Ekspor/impor arsip `.lcbackup`, dukungan lisensi Free/Pro dengan verifikasi offline Ed25519, serta pelaporan error *opt-in*.
-- **Auto-Update Aman**: Pembaruan otomatis di dalam aplikasi yang diverifikasi secara kriptografi sebelum dipasang.
-
-## Situs LooseCast
-
-Lihat [panduan penggunaan](https://loosecast.web.id/help) atau [pilih installer](https://loosecast.web.id/download) untuk Windows dan Linux.
-
-## Unduh Installer
-
-Kunjungi halaman **[Latest Release](https://github.com/Fadhila36/loosecast-releases/releases/latest)** untuk mengunduh:
-
-- **Windows 10/11 x64**: `LooseCast_<version>_x64-setup.exe`
-- **Linux x64 (AppImage, mendukung auto-update)**: `LooseCast_<version>_amd64.AppImage`
-- **Linux Debian/Ubuntu amd64**: `LooseCast_<version>_amd64.deb`
-
-## Keamanan & Verifikasi
-
-- **Verifikasi Checksum**: Setiap rilis menyertakan `SHA256SUMS.txt` untuk memastikan keutuhan file installer.
-- **Tanda Tangan Kriptografi**: Manifest `latest.json` dan file `.sig` diverifikasi menggunakan kunci publik Ed25519/minisign bawaan aplikasi.
-- **Privasi & Source Code**: Kontrol siaran, audio, dan media berjalan secara lokal di perangkat Anda. Kode sumber utama dikelola pada repositori privat.
+Repositori ini berisi berkas unduhan dan data pembaruan otomatis LooseCast. Kode sumber aplikasinya tidak dipublikasikan di sini.
